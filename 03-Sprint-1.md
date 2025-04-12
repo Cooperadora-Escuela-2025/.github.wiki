@@ -16,9 +16,9 @@ Deben referirse a lo realizado en el Módulo Programador Web mencionado mas arri
 
 ## Backend
 
--DER, Modelo Relacional, Script de la base de datos todo actualizado, 
--Modelo de Caso de Uso y Diagrama de Clases .(1 mínimo. Ej. CRUD de Producto o Servicio).
--Creación de Apis Rest para: manipular los productos (alta, baja, modificación, lectura, listar), para el carrito de compras y finalmente para lograr la autenticación (login y registro de usuario).
+- DER, Modelo Relacional, Script de la base de datos todo actualizado, 
+- Modelo de Caso de Uso y Diagrama de Clases .(1 mínimo. Ej. CRUD de Producto o Servicio).
+- Creación de Apis Rest para: manipular los productos (alta, baja, modificación, lectura, listar), para el carrito de compras y finalmente para lograr la autenticación (login y registro de usuario).
 
 ## Rúbricas de valoración Sprint 1
 
