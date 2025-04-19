@@ -14,7 +14,8 @@ Durante la reunión se abordaron los siguientes temas:
 **4. Elección de Scrum Master.**
 
 
-- 17 de abril:
+
+-17 de abril:
 
 Se realizó una reunión a través de [Google Meet](https://meet.google.com/) con el fin de organizar el final del sprint 0 y designar puntos importantes como:
 
