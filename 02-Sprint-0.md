@@ -1,6 +1,4 @@
-Sprint 0
-
-Dailys:
+**# Dailys:**
 
 -12 de abril:
 
