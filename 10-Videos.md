@@ -1,3 +1,0 @@
-# Elevator pitch 
-
-#### Enlace:
