@@ -8,7 +8,6 @@ Welcome to the Cooperadora Escuela wiki!
 |[Sprint 0](https://github.com/Cooperadora-Escuela-2025/.github/wiki/02-Sprint-0)|Resumen del Sprint 0|
 |[Sprint 1](https://github.com/Cooperadora-Escuela-2025/.github/wiki/03-Sprint-1)|Resumen del Sprint 1|
 |[Sprint 2](https://github.com/Cooperadora-Escuela-2025/.github/wiki/04-Sprint-2)|Resumen del Sprint 2|
-|[Dailys](https://github.com/Cooperadora-Escuela-2025/.github/wiki/05-Dailys)|Resumen de las Dailys|
 |[Proyecto](https://github.com/Cooperadora-Escuela-2025/.github/wiki/06-Proyecto)|Link al proyecto kanban|
 |[Requerimientos](https://github.com/Cooperadora-Escuela-2025/.github/wiki/07-Requerimientos)|Requerimientos Funcionales y No Funcionales|
 |[IEEE830](https://github.com/Cooperadora-Escuela-2025/.github/wiki/08-IEEE830)|Documentacion del IEEE830|
